@@ -9,8 +9,8 @@ Este proyecto documenta la creación y administración de un servidor NAS domés
 - Motherboard: Asus Prime B460M-A R2.0
 - CPU: Intel Celeron G5925
 - RAM: 4 X 4 ADATA DDR4 (16GB)
-- SSD: 128GB
-- HDD: 1TB
+- SSD: 240GB
+- HDD: 2TB
 - Fuente: CORSAIR CV450
 
 ## Objetivos del proyecto
